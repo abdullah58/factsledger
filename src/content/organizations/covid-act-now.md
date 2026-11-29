@@ -32,7 +32,7 @@ timeline:
   - year: "2020"
     event: Registers as the 501(c)(3) nonprofit "Act Now Coalition."
     sourceType: Nonprofit filing
-  - year: "2022"
+  - year: "2021"
     event: A Carnegie Mellon-affiliated paper published via PNAS cites Covid Act Now as a public dashboard built on CDC testing data.
     sourceType: Academic publisher
   - year: "2024"
@@ -60,14 +60,6 @@ openItems:
     No major national outlet (New York Times, Washington Post, Bloomberg, Wired) coverage was located in this
     research pass; this does not necessarily mean none exists, only that none was confirmed by direct verification.
   - A co-founder's own biography claims collaboration with the CDC, the White House and the U.S. military; this was not independently corroborated and is not stated here.
-related:
-  - label: "Stanford University"
-    href: /universities/stanford-university/
-  - label: "ProPublica"
-    href: /organizations/propublica/
-  - label: "Google"
-    href: /organizations/google/
-
 sources:
   - title: "New tool helps policymakers address COVID-19"
     url: https://yaledailynews.com/blog/2020/04/02/new-tool-helps-policymakers-address-covid-19/
@@ -113,37 +105,37 @@ draft: false
 
 ## Overview
 
-Covid Act Now was a COVID-19 data and risk-tracking website, covidactnow.org, launched on 20 March 2020 by Max
-Henderson, a former Google data scientist; Jonathan Kreiss-Tomkins, an Alaska state legislator; and Igor Kofman, a
-former chief technology officer of Dropbox Paper
+Covid Act Now was a [COVID-19](/events/covid-19-pandemic/) data and risk-tracking website, covidactnow.org, launched on 20 March 2020 by [Max Henderson](/people/max-henderson/),
+a former [Google](/organizations/google/) data scientist; [Jonathan Kreiss-Tomkins](/people/jonathan-kreiss-tomkins/), an [Alaska](/places/alaska/) state legislator; and [Igor Kofman](/people/igor-kofman/), a
+former chief technology officer of [Dropbox Paper](/organizations/dropbox/)
 ([Yale Daily News](https://yaledailynews.com/blog/2020/04/02/new-tool-helps-policymakers-address-covid-19/)). The
 site drew roughly 8 million visitors in its first week and grew into an operation of about 50, largely volunteer,
-staff, with support from James Tamplin, a co-founder of Firebase, who helped secure nonprofit status and lead
-fundraising, and with input from Georgetown University's Center for Global Health Science and Security and
-Stanford University's Clinical Excellence Research Center
+staff, with support from [James Tamplin](/people/james-tamplin/), a co-founder of [Firebase](/organizations/firebase/), who helped secure nonprofit status and lead
+fundraising, and with input from [Georgetown University](/universities/georgetown-university/)'s Center for Global Health Science and Security and
+[Stanford University](/universities/stanford-university/)'s Clinical Excellence Research Center
 ([University of Wisconsin–Madison](https://engineering.wisc.edu/news/model-response-alum-helps-launch-covid-data-hub)).
 The underlying organization registered as the 501(c)(3) nonprofit Act Now Coalition
 ([ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/850613766)).
 
 ## Use during the pandemic
 
-In March 2020, Dallas County Judge Clay Jenkins cited a projection chart from covidactnow.org — showing that, under
-only social-distancing measures, Texas hospitals could be overloaded by late April with as many as 430,000 deaths
+In March 2020, [Dallas County](/places/dallas-county/) Judge [Clay Jenkins](/people/clay-jenkins/) cited a projection chart from covidactnow.org — showing that, under
+only social-distancing measures, [Texas](/places/texas/) hospitals could be overloaded by late April with as many as 430,000 deaths
 statewide — in justifying a shelter-in-place order
 ([CBS News DFW](https://www.cbsnews.com/dfw/news/accurate-coronavirus-curve-graphs/)). The same report noted that
-health-data expert Harry Glorikian cautioned that testing shortfalls limited the accuracy of any model at the time,
+health-data expert [Harry Glorikian](/people/harry-glorikian/) cautioned that testing shortfalls limited the accuracy of any model at the time,
 while also noting that "every projection... is going to outstrip the number of beds we have in the United States"
-([CBS News DFW](https://www.cbsnews.com/dfw/news/accurate-coronavirus-curve-graphs/)). States including Michigan and
-Kentucky similarly referenced the organization's modeling when announcing their own stay-at-home orders
-([CBS News DFW](https://www.cbsnews.com/dfw/news/accurate-coronavirus-curve-graphs/)). In 2022, a paper on public
-health surveillance indicators published via the Proceedings of the National Academy of Sciences, associated with
-Carnegie Mellon University's Delphi Group, cited Covid Act Now as one of the public dashboards built using CDC
+([CBS News DFW](https://www.cbsnews.com/dfw/news/accurate-coronavirus-curve-graphs/)). States including [Michigan](/places/michigan/) and
+[Kentucky](/places/kentucky/) similarly referenced the organization's modeling when announcing their own stay-at-home orders
+([CBS News DFW](https://www.cbsnews.com/dfw/news/accurate-coronavirus-curve-graphs/)). In December 2021, a paper on public
+health surveillance indicators published via the [Proceedings of the National Academy of Sciences](/creative-works/pnas/), associated with
+[Carnegie Mellon University](/universities/carnegie-mellon-university/)'s Delphi Group, cited Covid Act Now as one of the public dashboards built using [CDC](/organizations/centers-for-disease-control-and-prevention/)
 testing-positivity data
 ([PNAS / Delphi Group](https://www.stat.cmu.edu/~ryantibs/papers/covidcast-indicators.pdf)).
 
 ## Financial history
 
-IRS filings compiled by ProPublica's Nonprofit Explorer show Act Now Coalition's reported annual revenue as
+IRS filings compiled by [ProPublica](/organizations/propublica/)'s Nonprofit Explorer show Act Now Coalition's reported annual revenue as
 approximately $1.55 million in 2020, $1.98 million in 2021, $1.54 million in 2022, $711,000 in 2023, and
 approximately $10.05 million in 2024
 ([ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/850613766)). No source
