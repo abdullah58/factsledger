@@ -144,7 +144,7 @@ The club's best-known brush with a famous startup is often misdescribed, so the 
 
 | | Harvard Business School Club of New York | Harvard Club of New York City |
 |---|---|---|
-| Members | HBS alumni only | Harvard University alumni, faculty, officers |
+| Members | HBS alumni only | [Harvard University](/universities/harvard-university/) alumni, faculty, officers |
 | Founded | 1920 (club's account; IRS filing says 1962) | 1865 |
 | Legal form | 501(c)(3) public charity | Private social club |
 | Base | 1460 Broadway, no clubhouse | 35 West 44th Street clubhouse |

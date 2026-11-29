@@ -99,6 +99,6 @@ On 3 June 2022, La Banque Postale announced that all conditions of the offer wer
 ## What this profile does not claim
 
 - It does not pin down the formal delisting date from an independent source — the AMF's squeeze-out notice itself was not read; the profile reports the 3 June 2022 fulfillment (97.79%) and the squeeze-out request, which the independent record supports.
-- It does not use CNP's claimed 1998 listing date or its "leading personal insurer in France" positioning, which appeared only on tier3 pages not read or not citable.
+- It does not use CNP's claimed 1998 listing date or its "leading personal insurer in [France](/places/france/)" positioning, which appeared only on tier3 pages not read or not citable.
 - It does not describe the April 2023 creation of "CNP Assurances Holding," which was covered only by the companies' own announcements that this wave does not cite.
 - It does not characterize the takeover as friendly or hostile beyond what the press reports — it reports the mechanics (price, premium, squeeze-out target) as published by the independent press.

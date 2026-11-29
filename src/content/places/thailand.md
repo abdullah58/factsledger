@@ -205,7 +205,7 @@ The current settlement dates to the 2017 constitution, Thailand's 20th since 193
 
 ## Economy: factories, farms and visitors
 
-Thailand is an upper-middle-income economy whose output the World Bank puts at $577.01 billion in 2025, or $8,056.6 per person, growing 2.4% that year ([World Bank](https://data.worldbank.org/?locations=XT-TH)). In purchasing-power terms the CIA World Factbook puts GDP at $1.558 trillion in 2024, with real GDP per capita of $21,700 ([CIA World Factbook](https://theworldfactbook.org/country/thailand.html)). Services produce about 60% of GDP and industry about 31%, while agriculture contributes only about 9% — yet agriculture still employs roughly one-third of the workforce, mostly in informal and vulnerable jobs ([OECD](https://www.oecd.org/en/publications/multi-dimensional-review-of-thailand-volume-2_9789264307674-en/full-report/component-6.html)). The export mix tells the same story of a manufacturing hub: electronics, automobiles and parts, processed foods and agricultural commodities. Its main export partners are the [United States](/places/united-states/) (18%), [China](/places/china/) (13%) and Japan (7%), on 2023 figures ([CIA World Factbook](https://theworldfactbook.org/country/thailand.html)).
+Thailand is an upper-middle-income economy whose output the World Bank puts at $577.01 billion in 2025, or $8,056.6 per person, growing 2.4% that year ([World Bank](https://data.worldbank.org/?locations=XT-TH)). In purchasing-power terms the CIA World Factbook puts GDP at $1.558 trillion in 2024, with real GDP per capita of $21,700 ([CIA World Factbook](https://theworldfactbook.org/country/thailand.html)). Services produce about 60% of GDP and industry about 31%, while agriculture contributes only about 9% — yet agriculture still employs roughly one-third of the workforce, mostly in informal and vulnerable jobs ([OECD](https://www.oecd.org/en/publications/multi-dimensional-review-of-thailand-volume-2_9789264307674-en/full-report/component-6.html)). The export mix tells the same story of a manufacturing hub: electronics, automobiles and parts, processed foods and agricultural commodities. Its main export partners are the [United States](/places/united-states/) (18%), [China](/places/china/) (13%) and [Japan](/places/japan/) (7%), on 2023 figures ([CIA World Factbook](https://theworldfactbook.org/country/thailand.html)).
 
 Tourism is the third leg, and it has recovered strongly since the pandemic: Thailand welcomed 35.5 million international tourists in 2024, generating THB 1.7 trillion — about US$54.2 billion — or approximately 9% of GDP ([FinTech News Singapore](https://fintechnews.sg/124222/thailand/top-payment-trends-among-tourists-visiting-thailand/)). Rice, rubber, sugarcane and cassava remain the farm backbone, so the industrial economy still sits on a rural base.
 
@@ -218,7 +218,7 @@ The regional income gap is stark: the OECD puts GDP per capita at about $25,000 
 | Region | GDP per capita, PPP (approx.) | Comparable to |
 | --- | --- | --- |
 | Bangkok Metropolitan Area | ~$25,000 | Poland / Hungary |
-| East | ~$23,000 | Latvia / Chile |
+| East | ~$23,000 | Latvia / [Chile](/places/chile/) |
 | Centre | ~$15,000 | Brazil / Algeria |
 | National average | ~$11,500 | Peru / Mongolia |
 | West and South | ~$7,000 | Guatemala / Philippines |

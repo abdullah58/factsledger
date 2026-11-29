@@ -122,7 +122,7 @@ Over time she learned to write, produced her own pieces, pitched ideas, and work
 Lou Dobbs weekend program
 ([South Lakes Sentinel](https://www.southlakessentinel.com/uncategorized/2013/02/22/shibani-joshi-fox-business-reporter-and-anchor/)).
 
-She then earned an MBA at Harvard Business School, where she wrote for the school newspaper
+She then earned an MBA at [Harvard Business School](/universities/harvard-business-school/), where she wrote for the school newspaper
 and served as president of the Media and Entertainment Club to stay close to journalism
 ([South Lakes Sentinel](https://www.southlakessentinel.com/uncategorized/2013/02/22/shibani-joshi-fox-business-reporter-and-anchor/)).
 Finding work after Harvard was difficult; to get the on-air experience she needed, she took

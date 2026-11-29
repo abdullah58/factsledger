@@ -216,7 +216,7 @@ On February 17, 2026, Hacıoğlu was detained in an operation run by the Istanbu
 ## FAQ
 
 **Who did İsmail Hacıoğlu play in *Ayla: The Daughter of War*?**
-He played the young Süleyman Dilbirliği, the Korean War sergeant at the center of the film, with veteran actor Çetin Tekindor playing the elderly Dilbirliği. Directed by Can Ülkay, the film was Turkey's submission for the Academy Award for Best Foreign Language Film ([Hürriyet Daily News](https://www.hurriyetdailynews.com/turkeys-oscar-nominee-ayla-brings-korean-war-memories-117633)).
+He played the young Süleyman Dilbirliği, the [Korean War](/events/korean-war/) sergeant at the center of the film, with veteran actor Çetin Tekindor playing the elderly Dilbirliği. Directed by Can Ülkay, the film was Turkey's submission for the Academy Award for Best Foreign Language Film ([Hürriyet Daily News](https://www.hurriyetdailynews.com/turkeys-oscar-nominee-ayla-brings-korean-war-memories-117633)).
 
 **Did İsmail Hacıoğlu really sing in the Cem Karaca film?**
 Yes. In *Cem Karaca'nın Gözyaşları* (2024) he performed all of Karaca's songs himself, according to multiple Turkish outlets. He was also 3D face-scanned for his prosthetics — reportedly a Turkish-cinema first. The lead role had first been offered to Haluk Levent and Erdal Beşikçioğlu before going to him ([diziler.com](https://www.diziler.com/haber/cem-karacanin-gozyaslarinin-fragmani-yayinlandi-tum-sarkilari-ismail-hacioglu-seslendirdi-34067); [CafeSiyaset](https://www.cafesiyaset.com/amp/haber/ismail-hacioglu-nasil-cem-karaca-oldu-h43971.html); [Teammy](http://teammy.com/2023/07/02/41899/)).

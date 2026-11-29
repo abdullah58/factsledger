@@ -223,5 +223,5 @@ Raymond Chun has been Group President and CEO since February 1, 2025, succeeding
 - It does not assert a current (2025) employee headcount, revenue or net income; those figures were not verified from a fully-read source.
 - It does not state a current branch count, and it notes that secondary summaries disagree on the 1955 opening-day figures — it uses TD's own count of 449 branches and about 4,700 employees.
 - It does not present TD's North-America ranking as fixed: the bank called itself fifth-largest in May 2023 and sixth-largest from October 2024, and the profile uses the latest figure.
-- It does not assert the 1998 TD–CIBC merger proposal, which appears in secondary summaries but was not verified from a fully-read source.
+- It does not assert the 1998 TD–[CIBC](/organizations/cibc/) merger proposal, which appears in secondary summaries but was not verified from a fully-read source.
 - It does not claim the First Horizon deal failed because of First Horizon: TD said the lack of a regulatory-approval timetable was for reasons unrelated to First Horizon.

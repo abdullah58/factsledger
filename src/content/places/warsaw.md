@@ -121,7 +121,7 @@ As the capital of the Republic of Poland, Warsaw houses all the central institut
 | Royal Castle | Magnificently reconstructed in late-18th-century style on Castle Square; demolished in the war and opened to visitors in 1984 |
 | St. John's Cathedral and the Barbican | Gothic cathedral and red-brick fortifications remaining from the medieval period in the Old Town |
 | Church of the Holy Cross | Contains the heart of Frédéric Chopin |
-| Nicolaus Copernicus statue | Stands on Krakowskie Przedmieście; the original replicated for Chicago's Copernicus monument |
+| [Nicolaus Copernicus](/people/nicolaus-copernicus/) statue | Stands on Krakowskie Przedmieście; the original replicated for Chicago's Copernicus monument |
 | Palace of Culture and Science | Massive Soviet-built landmark (1949) south of the Old Town |
 | Łazienki Park and Wilanów | Royal and aristocratic palaces, including John III Sobieski's Wilanów |
 

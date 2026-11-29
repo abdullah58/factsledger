@@ -121,4 +121,4 @@ transparent and fair process"
 No claim is made about the outcome of the 2020 lawsuit, since no independent source confirming its resolution was
 found. No claim is made about Chicago Landmark or National Register of Historic Places status for the Copernicus
 Center building, since none was independently confirmed. A promotional claim connecting the Foundation to
-Chicago's Pulaski Day Parade is not repeated here, since it could not be independently corroborated.
+Chicago's [Pulaski Day Parade](/events/pulaski-day-parade/) is not repeated here, since it could not be independently corroborated.

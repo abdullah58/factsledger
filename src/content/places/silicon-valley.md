@@ -140,7 +140,7 @@ Silicon Valley did not happen overnight. Its roots trace to the area around Stan
 | 1950s | Magnetic storage | IBM (RAMAC, San Jose) |
 | 1960s | Semiconductors | Fairchild Semiconductor |
 | 1970s | Personal computing | Apple Computer |
-| 1980s | Networking | Xerox PARC / 3Com |
+| 1980s | Networking | [Xerox PARC](/organizations/xerox-parc/) / 3Com |
 | 1990s | Internet infrastructure | Cisco Systems |
 | 2000s | Mobile platforms | Apple Inc. |
 

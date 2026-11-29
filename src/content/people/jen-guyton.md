@@ -115,5 +115,5 @@ Guyton's own website lists a considerably longer record of fellowships, grants a
 recognitions beyond her National Geographic Young Explorer designation, which is independently confirmed here
 via the Natural History Museum's own award page. A Fulbright-National Geographic fellowship and other claimed
 honors are not independently confirmed and are not included. A further academic paper attributed to her in the
-Proceedings of the National Academy of Sciences could not be directly confirmed at the publisher's site during
+[Proceedings of the National Academy of Sciences](/creative-works/pnas/) could not be directly confirmed at the publisher's site during
 research and is not cited.

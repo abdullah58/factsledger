@@ -222,7 +222,7 @@ Toronto's tech story has a legal chapter, and it is the reason this profile exis
 ## Frequently asked questions
 
 **Is Toronto the capital of Canada?**
-No. Ottawa is Canada's capital. Toronto is the capital of the province of Ontario, a role it has held since Confederation in 1867.
+No. [Ottawa](/places/ottawa/) is Canada's capital. Toronto is the capital of the province of Ontario, a role it has held since Confederation in 1867.
 
 **When was Toronto founded?**
 The town was founded as York in 1793 by Lieutenant-Governor John Graves Simcoe, and it was incorporated as the City of Toronto on March 6, 1834, with its former name restored.

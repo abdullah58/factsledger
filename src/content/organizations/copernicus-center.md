@@ -219,7 +219,7 @@ The Copernicus Center is a performing arts and cultural center at 5216 W. Lawren
 
 ### When did the Gateway Theater become the Copernicus Center?
 
-The Copernicus Foundation bought the Gateway Theater building in 1979, using surplus funds from its Nicolaus Copernicus monument campaign. The first remodeling stage was completed in 1981, the Solidarity Tower was added in 1985, and the Foundation took over running the theater itself that same year.
+The Copernicus Foundation bought the Gateway Theater building in 1979, using surplus funds from its [Nicolaus Copernicus](/people/nicolaus-copernicus/) monument campaign. The first remodeling stage was completed in 1981, the Solidarity Tower was added in 1985, and the Foundation took over running the theater itself that same year.
 
 ### Why is the theater called the Mitchell P. Kobelinski Theater?
 
@@ -236,7 +236,7 @@ Yes. Since 2023 the Foundation has operated the Pickwick Theatre in Park Ridge, 
 ## What this profile does not claim
 
 - It does not claim Chicago Landmark or National Register of Historic Places status for the building; no such status was confirmed.
-- It does not claim Pope John Paul II entered the theater: the Block Club Chicago piece, read in full on 2026-11-28, says he drove by from O'Hare in 1979; George H.W. Bush's event at the theater is confirmed by the same piece, undated.
+- It does not claim Pope John Paul II entered the theater: the [Block Club Chicago](/organizations/block-club-chicago/) piece, read in full on 2026-11-28, says he drove by from O'Hare in 1979; George H.W. Bush's event at the theater is confirmed by the same piece, undated.
 - It does not use the 1,890-seat figure found in secondary listings; it uses the Center's own figure of 1,852 seats today and about 2,000 at opening.
 - It does not reconcile the monument fundraising figures: the Park District says $150,000 was raised to replicate the Warsaw monument, while the Center's own history says the statue project raised over $300,000.
 - It does not assert that the Lake Shore Symphony Orchestra became orchestra-in-residence in 1988; that claim appears only in the lead index and was not verified from a fully-read source.

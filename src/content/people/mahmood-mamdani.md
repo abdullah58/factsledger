@@ -86,7 +86,7 @@ His latest book, *Slow Poison*, focuses on the making of the Ugandan state after
 
 Mira Nair and Mahmood Mamdani met in 1989 while she was in Uganda researching *Mississippi Masala*; Nair had intended to interview him about *From Citizen to Refugee* — instead, they fell in love. They married in 1991 and welcomed Zohran the same year, and the family moved to New York City in 1999 when Mahmood joined Columbia's faculty, settling on the Upper West Side.[^3]
 
-Mamdani's public positions have also drawn fire: Indian-media coverage describes his outspoken pro-Palestinian stance, his criticism of Israel's occupation policies, and his accusation that Columbia abandoned due process during campus protests as controversial among pro-Israel advocacy groups, with his son echoing the positions in his own politics.[^3]
+Mamdani's public positions have also drawn fire: Indian-media coverage describes his outspoken pro-Palestinian stance, his criticism of [Israel](/places/israel/)'s occupation policies, and his accusation that Columbia abandoned due process during campus protests as controversial among pro-Israel advocacy groups, with his son echoing the positions in his own politics.[^3]
 
 ## What this profile does not claim
 

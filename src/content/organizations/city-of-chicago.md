@@ -220,6 +220,6 @@ Chicago's four pension funds carried $35.6 billion in combined unfunded liabilit
 - It does not assert Council vote margins for the FY2026 budget; the press accounts reporting them were not read in full.
 - It does not present the $16.6 billion adopted FY2026 total as the only published figure; other accounts quote slightly different totals, likely reflecting different fund inclusions.
 - It does not use the City investor-relations page's population table as annual estimates; that page repeats the 2,746,388 census count for 2021–2024, while the Census Bureau estimates 2,731,585 at July 1, 2025.
-- It does not state any outcome for the 2020 lawsuit in which the Copernicus Foundation sued the City of Chicago over a firehouse sale; the reporting was not read in full.
+- It does not state any outcome for the 2020 lawsuit in which the [Copernicus Foundation](/organizations/copernicus-foundation/) sued the City of Chicago over a firehouse sale; the reporting was not read in full.
 - It does not assert a workforce figure beyond the 36,206 budgeted positions for 2025, or a debt figure beyond December 31, 2025.
 - It does not repeat Ballotpedia's account of the City's 2017 lawsuit against the U.S. Justice Department, which carries an internally inconsistent filing date.

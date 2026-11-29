@@ -151,7 +151,7 @@ Other notable Stanford alumni include writers Ken Kesey and Jeffrey Eugenides, a
 
 At the 2024 Paris Olympics, 59 Stanford-affiliated athletes won 39 medals ([Britannica](https://www.britannica.com/topic/Stanford-University)). Among the university's alumni in science and technology is [Dario Amodei](/people/dario-amodei), who enrolled at [Caltech](/universities/caltech) to study physics before transferring to Stanford, where he earned his bachelor's degree in physics in 2006; he went on to a Princeton doctorate in physics in 2011 ([Britannica](https://www.britannica.com/money/Dario-Amodei)).
 
-## The Silicon Valley relationship
+## The [Silicon Valley](/places/silicon-valley/) relationship
 
 Stanford's entanglement with Silicon Valley was not an accident of geography — it was a program. In the 1930s, Frederick Terman, then a professor in Stanford's Department of Electrical Engineering, was concerned that his graduates had to leave for the East Coast to find good jobs, and he decided to try to spawn a local industry in radio engineering. He brought together two of his former students, William Hewlett and David Packard, and convinced them to start Hewlett-Packard ([Science|Business](https://sciencebusiness.net/news/74363/A-licence-to-print-money)).
 

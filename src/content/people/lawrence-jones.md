@@ -83,7 +83,7 @@ From January 2022 through September 2023, Jones hosted the weekend program *Lawr
 
 During his Fox tenure he also hosted a 2020 primetime weekend special on race relations featuring civil rights activists, religious leaders, and law enforcement officials, and presented a [FOX Nation](/organizations/fox-nation/) event with NASCAR driver Bubba Wallace on his career and activism in the Black Lives Matter movement.[^1] He has frequently filled in as a guest host across the network's top-rated primetime programs.[^1]
 
-Jones is a native of Garland, Texas, and attended the University of North Texas.[^1] He has also served on the Dallas County Child Welfare Board.[^2]
+Jones is a native of Garland, Texas, and attended the University of North Texas.[^1] He has also served on the [Dallas County](/places/dallas-county/) Child Welfare Board.[^2]
 
 ## The 2019 Minnesota rally appearance
 

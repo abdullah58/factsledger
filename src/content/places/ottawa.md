@@ -220,7 +220,7 @@ Ottawa was selected in late 1857 and officially declared the capital of the Unit
 
 ### What is the Rideau Canal?
 
-The Rideau Canal is the more than 126-mile (203-km) waterway built between 1826 and 1832 under Lt. Col. John By, linking Ottawa with Lake Ontario at Kingston as a secure alternative to the St. Lawrence. Never used militarily, it drove Ottawa's early growth and is now a UNESCO World Heritage site used for boating and skating. ([Encyclopaedia Britannica](https://www.britannica.com/place/Ottawa))
+The Rideau Canal is the more than 126-mile (203-km) waterway built between 1826 and 1832 under Lt. Col. John By, linking Ottawa with Lake Ontario at Kingston as a secure alternative to the St. Lawrence. Never used militarily, it drove Ottawa's early growth and is now a [UNESCO](/organizations/unesco/) World Heritage site used for boating and skating. ([Encyclopaedia Britannica](https://www.britannica.com/place/Ottawa))
 
 ### Is Ottawa bilingual?
 

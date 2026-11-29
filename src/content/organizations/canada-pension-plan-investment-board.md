@@ -153,7 +153,7 @@ CPPIB does not appear on Axoni's 2018 Series B investor list, which names HSBC, 
 **What is CPP Investments?**
 CPP Investments is the operating name of the Canada Pension Plan Investment Board, created by Parliament in 1997 to invest the Canada Pension Plan Fund for more than 22 million contributors and beneficiaries ([Government of Canada](https://laws-lois.justice.gc.ca/eng/acts/C-8.3/page-1.html?txthl=on); [CPP Investments](https://www.cppinvestments.com/contact-us/)). It began investing in 1999 and has since earned C$549 billion in cumulative net income ([CPP Investments](https://www.cppinvestments.com/newsroom/cpp-investments-net-assets-total-793-3-billion-at-2026-fiscal-year-end/)).
 
-**Is CPP Investments part of the Government of Canada?**
+**Is CPP Investments part of the [Government of Canada](/organizations/government-of-canada/)?**
 No. The 1997 Act establishes it as a corporation that is expressly not an agent of Her Majesty, and its directors, officers and employees are not part of the federal public administration ([Government of Canada](https://laws-lois.justice.gc.ca/eng/acts/C-8.3/page-1.html?txthl=on)). A 12-director board manages it, under a legislated mandate to invest for maximum return without undue risk of loss ([Government of Canada](https://laws-lois.justice.gc.ca/eng/acts/C-8.3/page-1.html?txthl=on)).
 
 **How big is the CPP Fund?**

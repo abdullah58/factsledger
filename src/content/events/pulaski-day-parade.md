@@ -226,6 +226,6 @@ Pulaski never set foot in Illinois, but Chicago's large Polish community pushed 
 
 - It does not claim that a current annual marching street parade takes place in Chicago: no full-read source in this pass verifies one, and the modern observance documented here is a museum ceremony.
 - It does not claim the 1958 parade's route or scale, which no full-read source verified.
-- It does not assert any association between the Pulaski Day Parade and the Copernicus Foundation: a promotional claim linking the Foundation to the parade could not be independently corroborated, so no association is stated and no link is made.
+- It does not assert any association between the Pulaski Day Parade and the [Copernicus Foundation](/organizations/copernicus-foundation/): a promotional claim linking the Foundation to the parade could not be independently corroborated, so no association is stated and no link is made.
 - It does not resolve the birth-year disagreement (1745 vs 1740 vs 1747), the 1931 vs 1933 dating of the *Pulaski at Savannah* painting, the 1973 vs 1977 commemorative-designation accounts, or the $10,000 vs $9,000 fundraising arithmetic; each is flagged in the frontmatter.
 - It does not repeat the National Guard article's error describing Pulaski's 1777 service as part of the American Civil War.

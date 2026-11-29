@@ -101,7 +101,7 @@ The Carlson–Trump rupture kept widening. On September 24, 2026, Carlson told N
 
 ## From *60 Minutes* to the Gatekeepers
 
-Whipple's access is not an accident; it is the product of a long career spent interviewing people who do not usually talk. After stints at *Foreign Policy* and *Newsweek*, he spent eight years as a reporter at *LIFE*, covering stories from famine in Somalia to apartheid in South Africa. [1] In 1986 he became a producer at CBS News *60 Minutes*, where he won a George Foster Peabody award. [1]
+Whipple's access is not an accident; it is the product of a long career spent interviewing people who do not usually talk. After stints at *Foreign Policy* and *Newsweek*, he spent eight years as a reporter at *LIFE*, covering stories from famine in Somalia to apartheid in South Africa. [1] In 1986 he became a producer at [CBS News](/organizations/cbs-news/) *60 Minutes*, where he won a George Foster Peabody award. [1]
 
 His own site fills in the texture the institutional bios skip. The Peabody was for "Mr. Snow Goes to Washington," a segment that resulted in a national ban on lawn darts. [5] He interviewed Winnie Mandela, Desmond Tutu, Ferdinand and Imelda Marcos, and Ted Kennedy; at *60 Minutes* he produced segments on Imelda Marcos, Corazon Aquino, John Connally, George H.W. Bush, and John McEnroe. [5] He later moved to [ABC News](/organizations/abc-news/) *PrimeTime Live*, where he won multiple Emmys — including one for investigative reporting on "Morgan Medical," a medical clinic rigged with hidden cameras — plus a Peabody for the network's September 11 coverage, a Columbia DuPont Gold Baton, a Christopher Award, and six CINE Golden Eagles. [1][5]
 

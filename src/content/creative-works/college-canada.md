@@ -231,7 +231,7 @@ The 2002 issue turned to workplace learning: Perrin Beatty on industry and colle
 
 ### Who published College Canada?
 
-The Association of Canadian Community Colleges published it from Ottawa, Ontario, with Lorna Malcolmson as editor-in-chief of the 2001 and 2002 issues. The association rebranded as Colleges and Institutes Canada (CICan) in 2014, and its 50th-anniversary history calls *College Canada* its flagship publication.
+The Association of Canadian Community Colleges published it from Ottawa, [Ontario](/places/ontario/), with Lorna Malcolmson as editor-in-chief of the 2001 and 2002 issues. The association rebranded as Colleges and Institutes Canada (CICan) in 2014, and its 50th-anniversary history calls *College Canada* its flagship publication.
 
 ### When did College Canada run?
 
