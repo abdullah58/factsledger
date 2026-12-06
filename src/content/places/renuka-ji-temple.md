@@ -92,7 +92,7 @@ draft: false
 
 ## Overview
 
-Renuka Lake and its adjoining temple sit in Sirmaur district, Himachal Pradesh, India, about
+Renuka Lake and its adjoining temple sit in Sirmaur district, [Himachal Pradesh](/places/himachal-pradesh/), India, about
 37 km from Nahan and 60 km from Paonta Sahib
 ([Sirmaur District Administration](https://hpsirmaur.nic.in/tourist-place/renuka-ji/)). This
 profile covers that physical lake-temple complex and the pilgrimage activity built around it —

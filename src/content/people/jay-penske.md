@@ -191,7 +191,7 @@ The son of automobile magnate Roger Penske, he graduated from the Wharton School
 | SXSW (50 percent) | 2021 | Half of the Austin festival via P-MRC | Undisclosed |
 | [Dick Clark Productions](/organizations/dick-clark-productions/) | 2023 | Awards-show producer acquired via Penske Media Eldridge | Undisclosed |
 | Vox Media (20 percent) | 2023 | Largest-shareholder stake; Penske joins Vox board | $100 million |
-| Vox Media (remainder) | 2026 | The Verge, Eater, SB Nation and others folded into PMX | Undisclosed |
+| Vox Media (remainder) | 2026 | [The Verge](/organizations/the-verge/), Eater, SB Nation and others folded into PMX | Undisclosed |
 | SXSW (full ownership) | 2026 | Remaining outside stakes bought out | Undisclosed |
 
 ## From Mail.com to a media roll-up

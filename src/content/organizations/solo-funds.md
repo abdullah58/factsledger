@@ -224,7 +224,7 @@ The platform grew fast after a false start, and its scale is the first thing any
 | Total equity raised | $53 million (company-reported) | August 2026 |
 | Cumulative revenue | $100 million-plus (company-reported) | August 2026 |
 
-The table mixes independently reported figures with company-reported ones, and the two kinds are labelled. The contrast that matters is between the scale and the capital: SoLo says it reached $100 million in revenue on $53 million raised, while the fintech peers it names — Revolut, Chime and Robinhood — each raised roughly six to ten times more capital before reaching the same revenue mark, according to the company's own comparison. ([PRNewswire (SoLo Funds)](https://www.prnewswire.com/news-releases/solo-funds-surpasses-100-million-in-revenue-on-just-53-million-raised-the-most-capital-efficient-milestone-in-fintech-history-302861273.html))
+The table mixes independently reported figures with company-reported ones, and the two kinds are labelled. The contrast that matters is between the scale and the capital: SoLo says it reached $100 million in revenue on $53 million raised, while the fintech peers it names — Revolut, [Chime](/organizations/chime/) and Robinhood — each raised roughly six to ten times more capital before reaching the same revenue mark, according to the company's own comparison. ([PRNewswire (SoLo Funds)](https://www.prnewswire.com/news-releases/solo-funds-surpasses-100-million-in-revenue-on-just-53-million-raised-the-most-capital-efficient-milestone-in-fintech-history-302861273.html))
 
 ## Founding, shutdown and relaunch
 

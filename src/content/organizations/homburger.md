@@ -170,7 +170,7 @@ Corporate transactions, capital markets and dispute resolution. Its capital mark
 
 **What was Homburger's role in the sale of D.A.S.?**
 
-Homburger advised ERGO on the 2018 sale of [DAS Switzerland](/organizations/das-switzerland/) and the DAS Luxembourg and Slovakia legal insurance portfolios to Allianz, working alongside Wolf Theiss. Its team was led by partner Hansjürg Appenzeller with associates Anna Peter and Andreas Müller; the Swiss closing took place on April 3, 2018. ([CEE Legal Matters](https://ceelegalmatters.com/deals-and-cases/8008-wolf-theiss-advises-munich-re-group-on-ergo-group-sale-of-subsidiaries-to-allianz-group); [Reinsurance News](https://www.reinsurancene.ws/munich-res-ergo-sells-legal-insurance-subsidiaries-allianz/))
+Homburger advised ERGO on the 2018 sale of [DAS Switzerland](/organizations/das-switzerland/) and the DAS [Luxembourg](/places/luxembourg/) and Slovakia legal insurance portfolios to Allianz, working alongside Wolf Theiss. Its team was led by partner Hansjürg Appenzeller with associates Anna Peter and Andreas Müller; the Swiss closing took place on April 3, 2018. ([CEE Legal Matters](https://ceelegalmatters.com/deals-and-cases/8008-wolf-theiss-advises-munich-re-group-on-ergo-group-sale-of-subsidiaries-to-allianz-group); [Reinsurance News](https://www.reinsurancene.ws/munich-res-ergo-sells-legal-insurance-subsidiaries-allianz/))
 
 ## What this profile does not claim
 

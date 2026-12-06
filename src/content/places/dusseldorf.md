@@ -189,7 +189,7 @@ Düsseldorf's link to this batch's source article runs through its biggest corpo
 
 The ownership chain runs upward from there. [Munich Re](/organizations/munich-re/) became the sole owner of the group in 2001, and ERGO's declaration names Münchener Rückversicherungs-Gesellschaft AG as its sole shareholder, with the group supervised by Germany's Federal Financial Supervisory Authority, BaFin ([ERGO](https://www.ergo.com/en/company/about-ergo/facts-and-figures); [ERGO Group AG](https://www.ergo.com/content/dam/ergocom/en/pdf/company/kyc/202609-kyc-declaration-ergo-group-ag.pdf)). The D.A.S. name survived inside the group for years: the German D.A.S. company was merged into ERGO Versicherung in 2015 with the D.A.S. brand maintained, before the group took its current structure and the name ERGO Group AG in 2016 ([ERGO](https://www.ergo.com/en/company/about-ergo/facts-and-figures)). The insurance connection is also the city's older story — Düsseldorf is a banking and wholesale centre and the administrative seat of many of the Ruhr's businesses, a role that predates ERGO by more than a century ([Britannica](https://www.britannica.com/print/article/174441)).
 
-## Trade fairs, fashion and Little Tokyo
+## Trade fairs, fashion and Little [Tokyo](/places/tokyo/)
 
 Düsseldorf's economy runs on meetings as much as on manufacturing. Messe Düsseldorf, with 305,000 square metres of exhibition space, organises nearly a fifth of premier trade shows globally and ranks as the tenth-largest convention centre worldwide, drawing 1.6 million trade-fair visitors in 2016 ([Hospitality Net](https://www.hospitalitynet.org/opinion/4112931/dusseldorf-hotel-market-pulse-is-it-the-rhines-turn-for-growth)). The city is served by Düsseldorf Airport, Germany's fourth-largest airport, which in its record year of 2019 offered 60 airlines flying direct to 151 destinations ([Hospitality Net](https://www.hospitalitynet.org/opinion/4112931/dusseldorf-hotel-market-pulse-is-it-the-rhines-turn-for-growth)). Its industries still include iron, steel, chemicals, glass and textiles, and its moated, tree-lined shopping street, the Königsallee, is one of Germany's best-known addresses ([Britannica](https://www.britannica.com/print/article/174441)).
 
@@ -215,7 +215,7 @@ The city's most distinctive community is its Japanese one. Almost 15,000 Japanes
 No. Berlin is Germany's capital. Düsseldorf is the capital of the state of North Rhine-Westphalia, a role it has held since the state was created in 1946, and it hosts the state parliament and the state government on the banks of the Rhine.
 
 **What is Düsseldorf's connection to ERGO and D.A.S.?**
-ERGO Group AG is headquartered at ERGO-Platz 1 in Düsseldorf. It was formed in 1997 when D.A.S., DKV, Hamburg-Mannheimer and Victoria merged, and Munich Re became its sole owner in 2001. The German D.A.S. company was merged into ERGO Versicherung in 2015.
+ERGO Group AG is headquartered at ERGO-Platz 1 in Düsseldorf. It was formed in 1997 when D.A.S., DKV, Hamburg-Mannheimer and Victoria merged, and [Munich](/places/munich/) Re became its sole owner in 2001. The German D.A.S. company was merged into ERGO Versicherung in 2015.
 
 **How many people live in Düsseldorf?**
 The Destatis-based estimate for 31 December 2024 is 618,685 people, up from 611,258 in the 2022 census and 586,291 in the 2011 census. The city covers 217 square kilometres in the Rhine-Ruhr region, which has a population of 11.4 million people.

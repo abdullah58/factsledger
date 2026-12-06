@@ -206,7 +206,7 @@ That scale was assembled deal by deal, not built from scratch: PMC began as an i
 | PMRC joint venture | 2020 | Terms undisclosed; joint ownership with MRC | Operations of Billboard, [The Hollywood Reporter](/organizations/the-hollywood-reporter/), [Vibe](/organizations/vibe/) |
 | Vox Media stake | 2023 | $100 million for 20% | Largest-shareholder position; Jay Penske joined Vox's board |
 | Dick Clark Productions | 2023 | Undisclosed, via Penske Media Eldridge | Golden Globes, American Music Awards, Billboard Music Awards |
-| Remaining Vox Media brands | 2026 | Undisclosed | The Verge, Eater, SB Nation, Popsugar, The Dodo, Thrillist, Punch |
+| Remaining Vox Media brands | 2026 | Undisclosed | [The Verge](/organizations/the-verge/), Eater, SB Nation, Popsugar, The Dodo, Thrillist, Punch |
 
 ## From an internet-services startup to a trade-paper buyer
 

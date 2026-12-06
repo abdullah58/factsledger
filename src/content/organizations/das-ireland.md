@@ -131,7 +131,7 @@ A strategic review prompted by the anticipated exit of the UK from the European 
 
 ## The Part VII transfer
 
-Completion came through the courts: the High Court of Justice in England and Wales, sitting in [London](/places/london/), approved the Part VII transfer of the Irish-branch policies (excluding Northern Ireland business) to ARAG Allgemeine Versicherungs-AG on 28 July 2020, effective 31 July 2020. ([ARAG](https://www.arag.ie/DASIrelandSale/))
+Completion came through the courts: the High Court of Justice in [England](/places/england/) and Wales, sitting in [London](/places/london/), approved the Part VII transfer of the Irish-branch policies (excluding Northern Ireland business) to ARAG Allgemeine Versicherungs-AG on 28 July 2020, effective 31 July 2020. ([ARAG](https://www.arag.ie/DASIrelandSale/))
 
 | Date | Milestone |
 | --- | --- |

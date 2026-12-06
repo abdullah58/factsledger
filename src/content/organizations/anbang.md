@@ -192,7 +192,7 @@ The deal that made Anbang world-famous came first. On 6 October 2014 Hilton Worl
 | --- | --- | --- |
 | Waldorf Astoria New York (from Hilton) | 2014 | $1.95 billion |
 | Fidea NV (Belgian insurer) | 2014 | Acquired October 2014; price not stated in the source read |
-| Delta Lloyd Bank Belgium (from [Delta Lloyd Group](/organizations/delta-lloyd-group/)) | 2015 | €206 million at completion (announced at €219 million) |
+| [Delta Lloyd Bank](/organizations/delta-lloyd-bank/) Belgium (from [Delta Lloyd Group](/organizations/delta-lloyd-group/)) | 2015 | €206 million at completion (announced at €219 million) |
 | Vivat (Dutch insurer, from SNS Reaal) | 2015 | €150 million, plus up to €1 billion recapitalisation and €552 million loan repayment |
 | Fidelity & Guaranty Life (US insurer) | 2015 | $1.6 billion |
 | Tong Yang Life (South Korean insurer) | 2015 | About $950 million |

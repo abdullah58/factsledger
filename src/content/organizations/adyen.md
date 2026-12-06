@@ -122,7 +122,7 @@ Van der Does, a University of Amsterdam and Harvard Business School graduate who
 
 ## What this profile does not claim
 
-- This profile does not claim Adyen is supervised by De Nederlandsche Bank specifically; the DNB register entry was not independently retrieved. It states the European banking licence and acquiring-bank status per the sources read.
+- This profile does not claim Adyen is supervised by [De Nederlandsche Bank](/organizations/de-nederlandsche-bank/) specifically; the DNB register entry was not independently retrieved. It states the European banking licence and acquiring-bank status per the sources read.
 - It does not repeat the "Adyen means 'start over again'" etymology; the only source for it was not citable.
 - The profile does not claim Adyen has no competitors on the single-platform model — by 2018 analysts noted rivals including Stripe, PayPal and Worldpay were catching up with similar conversion-boosting tools ([Bloomberg](https://businessmirror.com.ph/2018/06/12/it-took-a-1-billion-ipo-for-people-to-see-why-adyen-matters-in-the-market/)).
 - Financial figures are the company's own reported numbers (net revenue, processed volume), not independent audits of market share.

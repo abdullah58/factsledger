@@ -102,7 +102,7 @@ draft: false
 
 ## Overview
 
-Vladislav Mikosha (1909-2004) was a Soviet cinematographer and photojournalist born in Saratov, on the Volga River, to a ship captain's family. Health issues ruled out an early ambition toward a naval career, and in 1929 he enrolled at the State Film Technical School — later VGIK, the Soviet Union's main film school — despite having no prior photography experience ([Cineuropa](https://cineuropa.org/en/newsdetail/262415/); [Multimedia Art Museum, Moscow](https://mamm-mdf.ru/exhibitions/heroic-sevastopol/)).
+Vladislav Mikosha (1909-2004) was a Soviet cinematographer and photojournalist born in Saratov, on the Volga River, to a ship captain's family. Health issues ruled out an early ambition toward a naval career, and in 1929 he enrolled at the State Film Technical School — later VGIK, the [Soviet Union](/places/soviet-union/)'s main film school — despite having no prior photography experience ([Cineuropa](https://cineuropa.org/en/newsdetail/262415/); [Multimedia Art Museum, Moscow](https://mamm-mdf.ru/exhibitions/heroic-sevastopol/)).
 
 ## Early career
 

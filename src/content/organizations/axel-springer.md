@@ -163,7 +163,7 @@ KKR's €63-per-share tender offer in June 2019 valued Axel Springer at about �
 | 2015 | Acquires Business Insider | $450 million | PitchBook; Digiday |
 | 2016 | Acquires 93% of eMarketer | $242 million | PitchBook; CISLM |
 | 2019 | KKR tender offer takes Axel Springer private | ~€6.8 billion | PitchBook |
-| 2021 | Acquires Politico (plus E&E News, Protocol) | ~$1 billion | Digiday; Reuters |
+| 2021 | Acquires Politico (plus E&E News, Protocol) | ~$1 billion | Digiday; [Reuters](/organizations/reuters/) |
 | 2024 | Split: classifieds to KKR/CPP, media to family | €13.5 billion (group) | Reuters; PitchBook |
 | 2026 | Acquires Telegraph Media Group | £575 million | Reuters |
 

@@ -148,7 +148,7 @@ His eight years in office turned a mayor-appointed legal department into an inde
 
 Racine was born in Haiti in 1962, and his family fled the repressive Duvalier regime and immigrated to Washington, D.C., where he attended public schools — Murch Elementary, Deal Junior High and Wilson High — before graduating from St. John's College High School.[^1][^2] He earned a B.A. from the [University of Pennsylvania](/universities/university-of-pennsylvania/), where he captained the men's basketball team and was named its most valuable player, and a J.D. from the University of Virginia School of Law, where he volunteered in a legal clinic supporting the rights of migrant farm workers.[^1][^2]
 
-After law school he began as an associate at Venable LLP, then moved to the D.C. Public Defender Service, representing residents who could not afford a lawyer, and later practiced criminal defense and civil litigation at Cacheris & Treanor.[^1][^2] From 1997 to 2000 he served as Associate White House Counsel to President Bill Clinton, representing the President and White House staff in civil and criminal investigations, including congressional, [Department of Justice](/organizations/us-department-of-justice/) and Office of Independent Counsel inquiries.[^1]
+After law school he began as an associate at Venable LLP, then moved to the D.C. Public Defender Service, representing residents who could not afford a lawyer, and later practiced criminal defense and civil litigation at Cacheris & Treanor.[^1][^2] From 1997 to 2000 he served as Associate [White House](/places/white-house/) Counsel to President Bill Clinton, representing the President and White House staff in civil and criminal investigations, including congressional, [Department of Justice](/organizations/us-department-of-justice/) and Office of Independent Counsel inquiries.[^1]
 
 He rejoined Venable as a partner in 2002, taking on pro bono work that included defending a man facing execution in Virginia, and in 2006 he was elected the firm's managing partner — the first African American managing partner of a top-100 U.S. law firm.[^1][^10]
 
@@ -170,7 +170,7 @@ Racine's docket was built on the District's Consumer Protection Procedures Act, 
 
 | Case | Filed | Outcome |
 | --- | --- | --- |
-| Facebook / Cambridge Analytica | 2018 | Sued December 2018; Meta won summary judgment in June 2023 |
+| Facebook / [Cambridge Analytica](/organizations/cambridge-analytica/) | 2018 | Sued December 2018; Meta won summary judgment in June 2023 |
 | Amazon antitrust | 2021 | Dismissed March 2022 |
 | DoorDash tips | 2019 | $2.5 million settlement, November 2020 |
 | Google location data | 2022 | $9.5 million settlement, December 2022 |
